@@ -1,4 +1,13 @@
-Status of page: Experimental
+Status of the module: Experimental
+Link to DPN Dataset module: http://purl.org/dpn/dataset
+
+# About
+
+This DPN module introduces some DPN ontology extensions to facilitate dataset descriptions in more detail. It's based on DCAT, but provides additional semantics to capture temporal and geospatial aspects motivated by the eReefs project.
+
+This module is experimental so it has not been tested widely yet to date.
+
+# Design
 
 ![DPN Dataset](https://confluence.csiro.au/public/ER/files/263487673/263488895/1/1390357568547/dpn-dataset.png)
 
