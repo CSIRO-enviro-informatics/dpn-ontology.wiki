@@ -1,4 +1,4 @@
-This tutorial provides a walkthrough on creating a DPN description for a THREDDS web service endpoint. This example uses content from [https://github.com/CSIRO-LW-LD/dpn-ontology/wiki/Example:-eReefs-Hydrodynamic-Node](this example wiki page) and will present the RDF description as RDF Turtle-syntax.
+This tutorial provides a walkthrough on creating a DPN description for a THREDDS web service endpoint. This example uses content from [this example wiki page](https://github.com/CSIRO-LW-LD/dpn-ontology/wiki/Example:-eReefs-Hydrodynamic-Node) and will present the RDF description as RDF Turtle-syntax.
 
 
 # Preparation 
