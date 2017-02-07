@@ -10,17 +10,17 @@ Dataset descriptions in the vanilla DPN-O is currently just a stub allowing mini
 
 # Design 
 
-[https://github.com/CSIRO-LW-LD/dpn-ontology/wiki/Design:-Background](Background)
-[https://github.com/CSIRO-LW-LD/dpn-ontology/wiki/Design:-DPN-Ontology](DPN Ontology design)
-[https://github.com/CSIRO-LW-LD/dpn-ontology/wiki/Design:-DPN-module-for-services](DPN Services module)
-[https://github.com/CSIRO-LW-LD/dpn-ontology/wiki/Design:-DPN-module---Dataset](DPN Dataset module)
+[Background](https://github.com/CSIRO-LW-LD/dpn-ontology/wiki/Design:-Background)
+[DPN Ontology design](https://github.com/CSIRO-LW-LD/dpn-ontology/wiki/Design:-DPN-Ontology)
+[DPN Services module](https://github.com/CSIRO-LW-LD/dpn-ontology/wiki/Design:-DPN-module-for-services)
+[DPN Dataset module](https://github.com/CSIRO-LW-LD/dpn-ontology/wiki/Design:-DPN-module---Dataset)
 
 # Examples
-[https://github.com/CSIRO-LW-LD/dpn-ontology/wiki/Example:-CSIRO-Ocean-Colour-DPN](CSIRO Ocean Colour DPN (THREDDS))
-[https://github.com/CSIRO-LW-LD/dpn-ontology/wiki/Example:-data.gov.au-PSMA-Vic-State-Suburb-DPN](data.gov.au PSMA Vic State Suburb Geoserver)
-[https://github.com/CSIRO-LW-LD/dpn-ontology/wiki/Example:-eReefs-Hydrodynamic-Node](CSIRO Hydrodynamic DPN (THREDDS))
+[CSIRO Ocean Colour DPN (THREDDS)](https://github.com/CSIRO-LW-LD/dpn-ontology/wiki/Example:-CSIRO-Ocean-Colour-DPN)
+[data.gov.au PSMA Vic State Suburb Geoserver](https://github.com/CSIRO-LW-LD/dpn-ontology/wiki/Example:-data.gov.au-PSMA-Vic-State-Suburb-DPN)
+[CSIRO Hydrodynamic DPN (THREDDS)](https://github.com/CSIRO-LW-LD/dpn-ontology/wiki/Example:-eReefs-Hydrodynamic-Node)
 
 # Tutorial
-[https://github.com/CSIRO-LW-LD/dpn-ontology/wiki/Tutorial:-Describe-DPN-for-THREDDS-web-service-endpoint](Describing DPN for THREDDS web service)
+[Describing DPN for THREDDS web service](https://github.com/CSIRO-LW-LD/dpn-ontology/wiki/Tutorial:-Describe-DPN-for-THREDDS-web-service-endpoint)
 
 
